@@ -1,0 +1,271 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Email Transmission Quiz</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+        background: #f4f8fc;
+    }
+    header {
+        text-align: center;
+        padding: 20px;
+        background-color: #0078D7;
+        color: white;
+        font-size: 1.8em;
+        border-radius: 8px;
+    }
+    .container {
+        max-width: 800px;
+        margin: auto;
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .question {
+        margin-bottom: 25px;
+    }
+    .question h3 {
+        margin-bottom: 10px;
+    }
+    select, input[type="text"] {
+        width: 100%;
+        padding: 10px;
+        font-size: 1em;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+    }
+    .hint {
+        font-size: 0.9em;
+        color: #555;
+        margin-top: 5px;
+    }
+    .correct {
+        border: 2px solid green !important;
+        background-color: #e6ffe6;
+    }
+    button {
+        padding: 10px 20px;
+        background-color: #0078D7;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        font-size: 1em;
+        cursor: pointer;
+        margin-top: 20px;
+    }
+    button:hover {
+        background-color: #005a9e;
+    }
+</style>
+<script>
+function validateAnswer(input, correct) {
+    if (input.value.trim().toLowerCase() === correct.trim().toLowerCase()) {
+        input.style.backgroundColor = "#d4edda";
+        input.style.borderColor = "#28a745";
+    } else {
+        input.style.backgroundColor = "";
+        input.style.borderColor = "";
+    }
+}
+</script>
+</head>
+<nav id="main-menu">
+<h2>Lesson Navigation</h2>
+<ul>
+<li><a href="#exercise2">Exercise 2</a></li>
+<li><a href="#exercise3">Exercise 3</a></li>
+<li><a href="#exercise4">Exercise 4</a></li>
+</ul>
+</nav>
+<body><section id="exercise1"><h2>Exercise 1: Interesting Facts Gap Fill</h2><div style="background:#eef;padding:10px;border-radius:8px;margin-bottom:20px;"><strong>Word Bank:</strong><p>1861, 1876, 196, 1965, 20, 2019, 2023, 54000, 60, Alexander Graham Bell, Baghdad, Morse, Samuel Morse, spam, telescope</p></div><h3>Email</h3><p>Carrier or homing pigeons are birds that have been trained to find their way back home over great distances.</p><p>Carrier pigeons were used historically to send short messages on a small piece of paper attached to the leg of the bird.</p><p>They were used in battle by armies to communicate.</p><p>Some pigeons can fly at over <input data-answer="60" oninput="validateInput(this)" style="padding:5px;margin:5px;border:1px solid #ccc;border-radius:4px;" type="text"/> mph.</p><p>A regular carrier pigeon communication service had been created between <input data-answer="Baghdad" oninput="validateInput(this)" style="padding:5px;margin:5px;border:1px solid #ccc;border-radius:4px;" type="text"/> and Syria.</p><p>Over <input data-answer="54000" oninput="validateInput(this)" style="padding:5px;margin:5px;border:1px solid #ccc;border-radius:4px;" type="text"/> pigeons were used in WW1 and WW2 to relay secret messages.</p><h3></h3><p>The semaphore was first introduced in France when France was on the brink of a revolution.</p><p>Claude Chappe created a system made of towers placed less than <input data-answer="20" oninput="validateInput(this)" style="padding:5px;margin:5px;border:1px solid #ccc;border-radius:4px;" type="text"/> miles apart.</p><p>Each tower had two moving wooden arms and a crossbar.</p><p><input data-answer="196" oninput="validateInput(this)" style="padding:5px;margin:5px;border:1px solid #ccc;border-radius:4px;" type="text"/> different symbols were created based on the positions of the arms and crossbar.</p><p>A signal displayed by one tower would be observed by an operator using a <input data-answer="telescope" oninput="validateInput(this)" style="padding:5px;margin:5px;border:1px solid #ccc;border-radius:4px;" type="text"/> at the next tower.</p><p>Operators needed to check their nearest towers very regularly and re-create the signal as quickly as possible.</p><h3></h3><p>Two sets of inventors simultaneously developed an electrical telegraph: Wheatstone and Cooke in England, and <input data-answer="Samuel Morse" oninput="validateInput(this)" style="padding:5px;margin:5px;border:1px solid #ccc;border-radius:4px;" type="text"/> in the United States.</p><p><input data-answer="Morse" oninput="validateInput(this)" style="padding:5px;margin:5px;border:1px solid #ccc;border-radius:4px;" type="text"/> went on to develop an alphabet using dots and dashes known as Morse code.</p><p>By <input data-answer="1861" oninput="validateInput(this)" style="padding:5px;margin:5px;border:1px solid #ccc;border-radius:4px;" type="text"/>, this Morse telegraph system connected the West and East Coast of America.</p><h3></h3><p><input data-answer="Alexander Graham Bell" oninput="validateInput(this)" style="padding:5px;margin:5px;border:1px solid #ccc;border-radius:4px;" type="text"/> is commonly credited as the inventor of the telephone.</p><p>He filed for the patent of the telephone system in <input data-answer="1876" oninput="validateInput(this)" style="padding:5px;margin:5px;border:1px solid #ccc;border-radius:4px;" type="text"/></p><h3></h3><p>The very first version of what we now know as email was created in <input data-answer="1965" oninput="validateInput(this)" style="padding:5px;margin:5px;border:1px solid #ccc;border-radius:4px;" type="text"/> at MIT.</p><p>This allowed users to share files and messages on a central disk on a server.</p><p>In <input data-answer="2019" oninput="validateInput(this)" style="padding:5px;margin:5px;border:1px solid #ccc;border-radius:4px;" type="text"/>, there were 293.6 billion emails sent every day.</p><p>In <input data-answer="2023" oninput="validateInput(this)" style="padding:5px;margin:5px;border:1px solid #ccc;border-radius:4px;" type="text"/>, more than 347.3 billion emails will be sent daily.</p><p>At least half of all emails are <input data-answer="spam" oninput="validateInput(this)" style="padding:5px;margin:5px;border:1px solid #ccc;border-radius:4px;" type="text"/></p></section>
+<header>Email Transmission Quiz</header>
+<div class="container">
+<p>Explore how email messages travel across networks and test your understanding of common misconceptions.</p>
+<div class="question">
+<h3>1. Which method is commonly used to send messages over computer networks?</h3>
+<select id="q1">
+<option value="">-- Select an option --</option>
+<option value="letter">Letter</option>
+<option value="email">Email</option>
+<option value="carrier-pigeon">Carrier Pigeon</option>
+</select>
+<div class="hint">Hint: Think digital communication.</div>
+</div>
+<div class="question">
+<h3>2. What is a common misconception about how emails are transmitted?</h3>
+<select id="q2">
+<option value="">-- Select an option --</option>
+<option value="direct">They travel directly from sender to recipient</option>
+<option value="server-hop">They pass through multiple servers</option>
+<option value="fax">They are faxed across the internet</option>
+</select>
+<div class="hint">Hint: Consider how letters are routed through depots.</div>
+</div>
+<div class="question">
+<h3>3. What devices help relay an email message to its destination?</h3>
+<input id="q3" placeholder="Type your answer here..." type="text"/>
+<div class="hint">Hint: Think about mail servers or network nodes.</div>
+</div>
+<div class="question">
+<h3>4. What physical analogy helps explain email transmission?</h3>
+<input id="q4" placeholder="Type your answer here..." type="text"/>
+<div class="hint">Hint: Think about how letters travel or semaphore towers.</div>
+</div>
+<button onclick="checkAnswers()">Check Answers</button>
+</div>
+<script>
+function checkAnswers() {
+    // Question 1
+    const q1 = document.getElementById('q1');
+    if (q1.value === 'email') {
+        q1.classList.add('correct');
+    } else {
+        q1.classList.remove('correct');
+    }
+
+    // Question 2
+    const q2 = document.getElementById('q2');
+    if (q2.value === 'direct') {
+        q2.classList.add('correct');
+    } else {
+        q2.classList.remove('correct');
+    }
+
+    // Question 3
+    const q3 = document.getElementById('q3');
+    const answer3 = q3.value.trim().toLowerCase();
+    if (answer3.includes('server') || answer3.includes('mail')) {
+        q3.classList.add('correct');
+    } else {
+        q3.classList.remove('correct');
+    }
+
+    // Question 4
+    const q4 = document.getElementById('q4');
+    const answer4 = q4.value.trim().toLowerCase();
+    if (answer4.includes('letter') || answer4.includes('semaphore')) {
+        q4.classList.add('correct');
+    } else {
+        q4.classList.remove('correct');
+    }
+}
+</script>
+<section id="exercise3"><h2>Exercise 3: Exploring the Internet</h2>
+<div class="question">
+<label for="ex3_q1">1. Undersea cables are laid as much as how many metres below the surface of the water?</label>
+<input id="ex3_q1" oninput="validateAnswer(this, `8000 metres`)" type="text"/>
+</div>
+<div class="question">
+<label for="ex3_q2">2. How wide are the wires that carry Internet data beneath the oceans?</label>
+<input id="ex3_q2" oninput="validateAnswer(this, `The width of a human hair`)" type="text"/>
+</div>
+<div class="question">
+<label for="ex3_q3">3. When light shines along an optical fibre it stays within the fibre however much it bends. What is this called?</label>
+<input id="ex3_q3" oninput="validateAnswer(this, `Total internal reflection`)" type="text"/>
+</div>
+<div class="question">
+<label for="ex3_q4">4. How many videos could you stream at once through a single optical fibre?</label>
+<input id="ex3_q4" oninput="validateAnswer(this, `10000`)" type="text"/>
+</div>
+<div class="question">
+<label for="ex3_q5">5. Why are amplifiers added to cables under the sea every 50km or so?</label>
+<input id="ex3_q5" oninput="validateAnswer(this, `To boost the data signal`)" type="text"/>
+</div>
+<div class="question">
+<label for="ex3_q6">6. Why are anchors a possible problem for undersea Internet cables?</label>
+<input id="ex3_q6" oninput="validateAnswer(this, `They can tear the cable as they move along the sea floor`)" type="text"/>
+</div>
+<div class="question">
+<label for="ex3_q7">7. This new Google cable will link which three countries?</label>
+<input id="ex3_q7" oninput="validateAnswer(this, `The UK, Spain and the USA`)" type="text"/>
+</div>
+<div class="question">
+<label for="ex3_q8">8. What name has been given to the new cable?</label>
+<input id="ex3_q8" oninput="validateAnswer(this, `Grace Hopper`)" type="text"/>
+</div>
+<div class="question">
+<label for="ex3_q9">9. Where in Cornwall does the cable land?</label>
+<input id="ex3_q9" oninput="validateAnswer(this, `Bude`)" type="text"/>
+</div>
+<div class="question">
+<label for="ex3_q10">10. How many miles of cable have already been laid beneath the sea?</label>
+<input id="ex3_q10" oninput="validateAnswer(this, `750000 miles`)" type="text"/>
+</div>
+<div class="question">
+<label for="ex3_q11">11. How long does each cable last?</label>
+<input id="ex3_q11" oninput="validateAnswer(this, `About 25 years`)" type="text"/>
+</div>
+<div class="question">
+<label for="ex3_q12">12. Facebook is planning a new undersea cable to connect with how many African countries?</label>
+<input id="ex3_q12" oninput="validateAnswer(this, `16 countries`)" type="text"/>
+</div>
+</section><section id="exercise4"><h2>Exercise 4: Satellite Internet Activity</h2>
+<div class="question">
+<label for="ex4_q1">1. Lasers and radio waves move at what speed?</label>
+<input id="ex4_q1" oninput="validateAnswer(this, `The speed of light`)" type="text"/>
+</div>
+<div class="question">
+<label for="ex4_q2">2. Lasers move on a much higher what than radio waves?</label>
+<input id="ex4_q2" oninput="validateAnswer(this, `Frequency`)" type="text"/>
+</div>
+<div class="question">
+<label for="ex4_q3">3. How many satellites has Starlink already launched into orbit around the Earth?</label>
+<input id="ex4_q3" oninput="validateAnswer(this, `Over 1000`)" type="text"/>
+</div>
+<div class="question">
+<label for="ex4_q4">4. Where is OneWeb based?</label>
+<input id="ex4_q4" oninput="validateAnswer(this, `In the UK`)" type="text"/>
+</div>
+<div class="question">
+<label for="ex4_q5">5. How many satellites does OneWeb already have in orbit around the Earth?</label>
+<input id="ex4_q5" oninput="validateAnswer(this, `About 150`)" type="text"/>
+</div>
+<div class="question">
+<label for="ex4_q6">6. If you can’t get one of the new satellite Internet services, the video tells you what about the older services.</label>
+<input id="ex4_q6" oninput="validateAnswer(this, `They give slower Internet speeds and are quite expensive for what you get`)" type="text"/>
+</div>
+<div class="question">
+<label for="ex4_q7">7. When you see a dot of light from a satellite, how far above Earth’s surface is it?</label>
+<input id="ex4_q7" oninput="validateAnswer(this, `About 300km`)" type="text"/>
+</div>
+<div class="question">
+<label for="ex4_q8">8. How large is each satellite?</label>
+<input id="ex4_q8" oninput="validateAnswer(this, `The size of a dinner table`)" type="text"/>
+</div>
+<div class="question">
+<label for="ex4_q9">9. What does the video say about how many satellites Starlink plans to have in orbit?</label>
+<input id="ex4_q9" oninput="validateAnswer(this, `12000`)" type="text"/>
+</div>
+<div class="question">
+<label for="ex4_q10">10. How many satellites are put into each rocket launch?</label>
+<input id="ex4_q10" oninput="validateAnswer(this, `60`)" type="text"/>
+</div>
+<div class="question">
+<label for="ex4_q11">11. Do you need a new rocket for each launch?</label>
+<input id="ex4_q11" oninput="validateAnswer(this, `No, the Falcon 9 rockets are reusable`)" type="text"/>
+</div>
+<div class="question">
+<label for="ex4_q12">12. When the satellites reach their final positions, how far above the Earth’s surface are they?</label>
+<input id="ex4_q12" oninput="validateAnswer(this, `550km`)" type="text"/>
+</div>
+</section><script>
+function validateInput(input) {
+    const correct = input.getAttribute('data-answer').toLowerCase().trim();
+    const value = input.value.toLowerCase().trim();
+    if (value === correct) {
+        input.style.backgroundColor = '#c8f7c5';
+        input.style.borderColor = 'green';
+    } else {
+        input.style.backgroundColor = '';
+        input.style.borderColor = '#ccc';
+    }
+}
+</script></body>
+</html>
